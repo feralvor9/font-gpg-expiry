@@ -1,0 +1,1 @@
+Streams gzipped nginx logs in constant memory to correlate font subset requests with GPG signing key expiry timestamps, emitting compact JSON lines.
