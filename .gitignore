@@ -1,0 +1,9 @@
+# font-gpg-expiry (feralvor9) local ignores
+.DS_Store
+*.local
+.pytest_cache/
+*.swp
+.env.*.local
+tmp/
+.direnv/
+dist/
