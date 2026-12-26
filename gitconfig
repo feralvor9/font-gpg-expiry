@@ -1,0 +1,5 @@
+# configured for font-gpg-expiry (feralvor9)
+[init]
+	defaultBranch = main
+[pull]
+	rebase = true
